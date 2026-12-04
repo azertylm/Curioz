@@ -621,17 +621,6 @@ export function AlphabetteHeader({
                         Accès complet à Curioz ou à l’appli Alphabette de votre choix.
                       </p>
                     </div>
-                    <div className="rounded-[12px] border-[1.5px] border-[#f59e0b] p-[14px] bg-amber-50/50 dark:bg-amber-950/20">
-                      <div className="text-[13px] font-semibold text-amber-800 dark:text-amber-300">
-                        Toutes les applis
-                      </div>
-                      <div className="mt-[4px] text-[24px] font-bold font-mono tabular-nums text-[#0f172a] dark:text-white">
-                        40 € / an
-                      </div>
-                      <p className="mt-[6px] text-[13px] text-[#475569] dark:text-slate-300">
-                        Toute la suite Alphabette (Web + Android), nouveautés incluses.
-                      </p>
-                    </div>
                   </div>
                 </div>
                 <div className="mt-[20px] flex justify-end">
