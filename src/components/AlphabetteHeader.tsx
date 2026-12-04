@@ -605,7 +605,7 @@ export function AlphabetteHeader({
                 </div>
                 <div className="mt-[16px] space-y-[14px] text-[15px] leading-relaxed text-[#334155] dark:text-slate-200">
                   <p className="font-semibold text-[#0f172a] dark:text-white">
-                    Lancement de l’abonnement payant le 7 mai.
+                    Début de l’abonnement payant le  7 mai 2027.
                   </p>
                   <p>
                     Un compte unique Alphabette vous permettra de synchroniser votre Carnet de Curiosités et d’accéder
