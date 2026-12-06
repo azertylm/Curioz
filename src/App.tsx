@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { AlphabetteHeader } from './components/AlphabetteHeader';
+
 import { ScannerPanel } from './components/ScannerPanel';
 import { SpecimenFiche } from './components/SpecimenFiche';
 import { CarnetArchive } from './components/CarnetArchive';
@@ -228,19 +228,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8F6F1] text-[#1C1917] dark:bg-[#0B1220] dark:text-[#F1F5F9]">
-      <AlphabetteHeader
-        bigMode={bigMode}
-        onToggleBigMode={() => setBigMode((prev) => !prev)}
-        isDark={isDark}
-        onToggleDark={() => setIsDark((prev) => !prev)}
-        isSpeaking={isSpeaking}
-        onToggleSpeech={handleToggleSpeech}
-        simpleMode={simpleMode}
-        onToggleSimpleMode={handleToggleSimpleMode}
-        language={language}
-        onChangeLanguage={setLanguage}
-        onReturnHome={handleReturnHome}
-      />
+
 
       <main
         className="curioz-content flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8"
